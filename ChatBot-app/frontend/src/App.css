@@ -1,0 +1,52 @@
+/* Global reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f4f4f8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.App {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+
+/* Chat wrapper */
+.chat-wrapper {
+  height: 90vh;
+  width: 100%;
+  max-width: 700px;
+  border-radius: 1rem;
+  overflow: hidden;
+  background: #ffffff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  border: 1px solid #eee;
+}
+
+/* Message input customization (optional) */
+.cs-message-input__content-editor {
+  font-size: 1rem;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+/* Scrollbar styling (optional) */
+.cs-message-list::-webkit-scrollbar {
+  width: 6px;
+}
+.cs-message-list::-webkit-scrollbar-thumb {
+  background-color: #ccc;
+  border-radius: 3px;
+}
